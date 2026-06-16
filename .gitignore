@@ -1,0 +1,70 @@
+# ── Python ─────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+pip-log.txt
+
+# ── Virtual environment ─────────────────────────────────────────
+venv/
+env/
+.venv/
+ENV/
+
+# ── Data & model weights (too large for GitHub) ─────────────────
+data/
+models/*.pth
+models/*.pt
+models/*.pkl
+*.h5
+*.hdf5
+
+# ── Jupyter ─────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── OS ──────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ── IDE ─────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Streamlit ───────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Logs & temp ─────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+*.cache
+.cache/
+
+# ── Archive folders ─────────────────────────────────────────────
+archive*/
+
+# ── Large numpy/pickle files ────────────────────────────────────
+features/*.npy
+features/*.pkl
+processed/*.npy
+processed/*.pkl
+
+# ── Environment variables ───────────────────────────────────────
+.env
+.env.local

@@ -1,0 +1,7 @@
+Model,Type,Accuracy,CI_Lower,CI_Upper,N_train,N_test
+SVM (RBF),Classical,0.9,0.7985,0.9534,150,60
+Random Forest,Classical,0.8,0.6822,0.8817,150,60
+KNN (k=7),Classical,0.7667,0.6456,0.8556,150,60
+QSVM-Z,Quantum,0.85,0.7389,0.919,150,60
+QSVM-ZZ,Quantum,0.5333,0.4089,0.6537,150,60
+QSVM-PauliX,Quantum,0.9,0.7985,0.9534,150,60
