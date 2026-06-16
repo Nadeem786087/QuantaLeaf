@@ -133,7 +133,6 @@ QuantaLeaf/
 ### Prerequisites
 - Python 3.11.x
 - Windows 10/11, macOS, or Linux
-- CPU-only (no GPU required)
 
 ### Installation
 
