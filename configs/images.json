@@ -1,0 +1,1195 @@
+{
+ "revision": "7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+ "images": [
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::246.0",
+   "path": "raw/color/Potato___Early_blight/7584a5b8-b701-4255-9dde-a60b6442cc37___RS_Early.B 9154.JPG",
+   "sha": "fca276ce35bcee88178de0fc1544c51b123460fe",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::124.0",
+   "path": "raw/color/Potato___Early_blight/13ddd965-db42-4392-9798-fe0ba5ad7928___RS_Early.B 7631.JPG",
+   "sha": "b509087302093f9b12dd6ff40ba001a07b33cb22",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::104.0",
+   "path": "raw/color/Potato___Early_blight/2c48971d-9f73-401d-a62a-f3729d08b6c2___RS_Early.B 7463.JPG",
+   "sha": "2ed541b95e0a6d6585da5c2a90fa5bd0120b3168",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::44.0",
+   "path": "raw/color/Potato___Early_blight/b954c296-ae18-4efb-8a8c-450486faa919___RS_Early.B 6998.JPG",
+   "sha": "90e89f0792836ff3b7bebaa6d769d1b4042b962b",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::162.0",
+   "path": "raw/color/Potato___Early_blight/7a04081f-dd48-4a84-b7c1-611a50ae7886___RS_Early.B 8019.JPG",
+   "sha": "c10f7934aa37308f8abbe115e36b8fc960f9eb64",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::155.0",
+   "path": "raw/color/Potato___Early_blight/5dd2be45-9c02-4b82-a7be-ecbac29981a9___RS_Early.B 7947.JPG",
+   "sha": "f29ecf2924c2fd8dc355468d714f8c86968005bc",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::150.0",
+   "path": "raw/color/Potato___Early_blight/8f9aef15-0a7e-4b1f-883f-30b8cbc72fe4___RS_Early.B 7898.JPG",
+   "sha": "e5a5129dd628bcb72240032b97956cbbc7bfb40b",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::130.0",
+   "path": "raw/color/Potato___Early_blight/221c911f-e483-407c-b672-21150d09d57e___RS_Early.B 7678.JPG",
+   "sha": "4d39c8542f0b28fd0c8ae779ea9aac583e79aa84",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::43.0",
+   "path": "raw/color/Potato___Early_blight/98efaa2d-7587-48e8-8c19-4f7483e395cb___RS_Early.B 6982.JPG",
+   "sha": "1a19e235966bc1e96bee85ff417086594733b118",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::122.0",
+   "path": "raw/color/Potato___Early_blight/992a06a6-1aeb-4876-b33e-4267aa1a0c43___RS_Early.B 7618.JPG",
+   "sha": "67765097bb1ceb783479937bea35fd24bc49af20",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::3.0",
+   "path": "raw/color/Potato___Early_blight/f3ad73cc-2e88-4157-97ea-d57d87c5760c___RS_Early.B 6687.JPG",
+   "sha": "1ffc0cac87ca2ef28d63322ce8e3dc20f42439bc",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::96.0",
+   "path": "raw/color/Potato___Early_blight/a2fe15c2-1900-4fbd-9e69-771b1693cc68___RS_Early.B 7398.JPG",
+   "sha": "d9fa42e126b4d4cd0ec8c6ebfd0d2abb65109820",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::8.0",
+   "path": "raw/color/Potato___Early_blight/1de8ed75-0778-4364-9178-52c1bd0dffb4___RS_Early.B 6729.JPG",
+   "sha": "e0bcad840211db35e791be718e72de2cdefb97c0",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::224.0",
+   "path": "raw/color/Potato___Early_blight/96ab8c2b-9067-4af7-821c-b14a3c7e618f___RS_Early.B 8816.JPG",
+   "sha": "78ab3b2d8f65b554cb7a06ceef1241fd1e842c14",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::119.0",
+   "path": "raw/color/Potato___Early_blight/9cba8b9a-68a7-483a-bc77-6bacbbe7fc46___RS_Early.B 7588.JPG",
+   "sha": "52623ee3eff211c1dd67710f74427ec0ad585850",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::235.0",
+   "path": "raw/color/Potato___Early_blight/dcb9073d-df5b-4a15-aecf-1c3af587cd74___RS_Early.B 8982.JPG",
+   "sha": "f42b6214a040dff7d5330db9a1ca572dd438d7f6",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::197.0",
+   "path": "raw/color/Potato___Early_blight/6bd7d398-9cce-4282-a853-9625a641ebd6___RS_Early.B 8416.JPG",
+   "sha": "092e44589885040375b8dd6bc00595c194c743fc",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::106.0",
+   "path": "raw/color/Potato___Early_blight/1132bee0-fe6b-41a9-9583-7b959c2ca25f___RS_Early.B 7482.JPG",
+   "sha": "40790c819b72127426be9a7b1f62d3a5c729efb6",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::105.0",
+   "path": "raw/color/Potato___Early_blight/a89d6e67-d60e-49b5-8b87-e137b6a5181c___RS_Early.B 7472.JPG",
+   "sha": "1fb9e8e245aa864b117511e71ce9d02507dbcfad",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::12.0",
+   "path": "raw/color/Potato___Early_blight/434ccb1f-7a21-47f4-96b5-3e87bf5fe2a2___RS_Early.B 6760.JPG",
+   "sha": "d5c2442c6a2416579138ae20d4699e6a810b2545",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::149.0",
+   "path": "raw/color/Potato___Early_blight/33d72b8e-ae59-4fd4-8c74-eaf342682b47___RS_Early.B 7884.JPG",
+   "sha": "4dc149e100c20eb9bc6695e1ed529f4c03d9b34e",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::152.0",
+   "path": "raw/color/Potato___Early_blight/de44f09b-b207-4805-8970-2999f9c2dc7c___RS_Early.B 7917.JPG",
+   "sha": "e3548972f80c87d5ff3d2faa4ba7f761fe0dbfba",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::215.0",
+   "path": "raw/color/Potato___Early_blight/d06681cc-3ed1-4af2-ae40-2597eaea3dd4___RS_Early.B 8691.JPG",
+   "sha": "082df90e6661bc81a338ad218f7e250dd69f44bc",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::238.0",
+   "path": "raw/color/Potato___Early_blight/c5b121ff-fc3c-406a-8127-2a7e413a0903___RS_Early.B 9006.JPG",
+   "sha": "148744a9c511c40ee12828bc777565114509a448",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::97.0",
+   "path": "raw/color/Potato___Early_blight/26d0fa09-d463-461b-830c-3e970244cabb___RS_Early.B 7406.JPG",
+   "sha": "eca98828335b8253e088921df6554d1e1daddf0c",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::228.0",
+   "path": "raw/color/Potato___Early_blight/9d0c69df-f5dc-4118-a654-ab40d100b9b6___RS_Early.B 8870.JPG",
+   "sha": "349ccd6e3b364c7dc93a412920c627374874d59d",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::144.0",
+   "path": "raw/color/Potato___Early_blight/667c593c-acbf-468a-91a3-6fd8006c46c2___RS_Early.B 7830.JPG",
+   "sha": "01a538bd1f386e36f425a2fde9ed4c781ed13669",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::39.0",
+   "path": "raw/color/Potato___Early_blight/454203b9-0376-4db3-92ed-047545daa7c6___RS_Early.B 6953.JPG",
+   "sha": "2244a3d441d012359a5d13c0a4c7cbbfa98017a0",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::249.0",
+   "path": "raw/color/Potato___Early_blight/36548ca6-33b3-4a74-9b2a-52eba7aee9a3___RS_Early.B 9205.JPG",
+   "sha": "9c9a127688a756a0d93ec80896f6135c393e5a6e",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::35.0",
+   "path": "raw/color/Potato___Early_blight/8da2d8a3-159e-48eb-9ae6-fd82bdb22d5d___RS_Early.B 6923.JPG",
+   "sha": "ab89eb706c5a68dc980f80049815a240cb84283c",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::87.0",
+   "path": "raw/color/Potato___Early_blight/e09798e4-23b1-4485-873b-605bc350f327___RS_Early.B 7320.JPG",
+   "sha": "a25b4a23d36319a6bc3a3ea8a0c638447d2826e0",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::196.0",
+   "path": "raw/color/Potato___Early_blight/a02f78b3-da52-400a-ab11-7184df9ea485___RS_Early.B 8403.JPG",
+   "sha": "cfa494d26df929c65b4ea9517a8e1b8dfced0744",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::15.0",
+   "path": "raw/color/Potato___Early_blight/29508e75-1a9d-4838-b929-cf42f8638e83___RS_Early.B 6782.JPG",
+   "sha": "41631765de6b1e2eb69846a7f13a3a2651aba01d",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::201.0",
+   "path": "raw/color/Potato___Early_blight/357b61ef-a56b-4207-aa26-161b0ef3e635___RS_Early.B 8492.JPG",
+   "sha": "108920148d09cf43c8183870d5dd47d37dab9b59",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::234.0",
+   "path": "raw/color/Potato___Early_blight/4699d1d8-f931-4b1c-8fd4-03a58350a86d___RS_Early.B 8972.JPG",
+   "sha": "5f02ed7571dc5bbf6142991a2d04c24d4fc3cccb",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::163.0",
+   "path": "raw/color/Potato___Early_blight/610d8d2d-c28d-4d99-9f37-a6a79148b529___RS_Early.B 8023.JPG",
+   "sha": "8a217aec1d41b83807e28f68ff0929ed8c8fdcb2",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::60.0",
+   "path": "raw/color/Potato___Early_blight/fd59ab68-681f-4aca-ae95-6f73bf8caad7___RS_Early.B 7118.JPG",
+   "sha": "99619e7bb4d1db9442332c555fc114577db07f6c",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::10.0",
+   "path": "raw/color/Potato___Early_blight/f980fef9-bcf5-47fd-8426-2c503dc35f88___RS_Early.B 6745.JPG",
+   "sha": "595044d3d5888da498d7979de263a24ea318eebc",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::49.0",
+   "path": "raw/color/Potato___Early_blight/f3483bdf-7adf-40fe-b478-044b7c9daff2___RS_Early.B 7034.JPG",
+   "sha": "930de10907e31a49786b9662161a52761516fb0a",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::6.0",
+   "path": "raw/color/Potato___Early_blight/5dfcdf05-e64e-4992-84b8-a9fc9c49ce3c___RS_Early.B 6711.JPG",
+   "sha": "514ea1b24b4856795d7a0f05e1b9a2ce4556cf9d",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::135.0",
+   "path": "raw/color/Potato___Early_blight/91721448-8786-49f6-a66d-d410fe714676___RS_Early.B 7725.JPG",
+   "sha": "0dfa6e3353e6834373239b1348a762a965f21fa6",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::34.0",
+   "path": "raw/color/Potato___Early_blight/12429fa8-02ea-4017-88ef-b2d219b892f7___RS_Early.B 6916.JPG",
+   "sha": "6ae7bc65deccc9972aff1ec888a5306131232579",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::84.0",
+   "path": "raw/color/Potato___Early_blight/38a72c90-ed53-4432-b625-01c1f962f791___RS_Early.B 7302.JPG",
+   "sha": "8898c1b2305a883ef3ba0094d3571c4ecc009065",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::178.0",
+   "path": "raw/color/Potato___Early_blight/65cac614-d354-44f4-870b-dbb4fe26e120___RS_Early.B 8193.JPG",
+   "sha": "03130fbafccc31f93faf4c7d655e9a0729d2a051",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::67.0",
+   "path": "raw/color/Potato___Early_blight/cf38c261-5bae-4b5d-92b4-16c634557d2a___RS_Early.B 7169.JPG",
+   "sha": "9a7a8493e90518af77cea55faab12cc6cc1b2e07",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::134.0",
+   "path": "raw/color/Potato___Early_blight/f838c192-a78c-460c-ab90-313dd5014a47___RS_Early.B 7718.JPG",
+   "sha": "d2f45fd1cc417dd8201c04fb87044bf55ad18af1",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::80.0",
+   "path": "raw/color/Potato___Early_blight/bea108c2-bdf1-484d-807c-fa9431f4dc95___RS_Early.B 7265.JPG",
+   "sha": "62bac3a083519f269e9e31cc8a7bcf9a56e56c37",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::5.0",
+   "path": "raw/color/Potato___Early_blight/c3ce9bae-e62a-4dd9-afa0-f020c48b87cc___RS_Early.B 6704.JPG",
+   "sha": "55331094ed7165e5a5c35c2a4c32b89068238aa5",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::177.0",
+   "path": "raw/color/Potato___Early_blight/3682433d-fb0a-495b-a6e8-d753542b042b___RS_Early.B 8189.JPG",
+   "sha": "fc9e5fb860ebdb222da5d2ddabe5c850fff4cdf7",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::90.0",
+   "path": "raw/color/Potato___Early_blight/f8de1c8d-67a0-4825-9ad6-e15809ff909c___RS_Early.B 7348.JPG",
+   "sha": "c5fa199b559316ae208ee83580a48ee3708ad920",
+   "split": "train"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::81.0",
+   "path": "raw/color/Potato___Early_blight/04fd2a46-ddd4-4b0b-8f19-5ecca482a7d5___RS_Early.B 7273.JPG",
+   "sha": "e02092c347005be6ac14aa6f59b652506f99663f",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::187.0",
+   "path": "raw/color/Potato___Early_blight/93eaec77-3e91-415a-a029-c054a42c18aa___RS_Early.B 8296.JPG",
+   "sha": "6f673a67ed1f7fabff4e419d0b83ee59a4832dca",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::120.0",
+   "path": "raw/color/Potato___Early_blight/0ad3ba53-f01b-403b-a99d-5991eed85045___RS_Early.B 7600.JPG",
+   "sha": "1518f16a6980486eefe73122dcf04f4f3ec71789",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::181.0",
+   "path": "raw/color/Potato___Early_blight/42148e3c-34d6-484e-a4b8-8dc037667a4c___RS_Early.B 8235.JPG",
+   "sha": "66a2b1a1cd272b69a5fa328632cb45af36b791b9",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::179.0",
+   "path": "raw/color/Potato___Early_blight/4bac4925-72ff-43e7-8726-5e2126c6c30d___RS_Early.B 8206.JPG",
+   "sha": "0362d02964b682fce8efa010ace06ffc1374be6a",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::78.0",
+   "path": "raw/color/Potato___Early_blight/dbee10d3-333b-4c62-aa90-23c1f859519c___RS_Early.B 7252.JPG",
+   "sha": "cc3ab7196f124450a2f2e7e1c767f515d4519829",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::16.0",
+   "path": "raw/color/Potato___Early_blight/28f275f9-4dd9-479a-a005-ed442362840a___RS_Early.B 6790.JPG",
+   "sha": "752f69fd7ea4c5e710fc61450df187f7132b388b",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::109.0",
+   "path": "raw/color/Potato___Early_blight/f5fca019-b28f-4000-9d5e-b0b5fd061304___RS_Early.B 7503.JPG",
+   "sha": "03513d2b8e67789bd966ab8a38d75a66340f6d4b",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::41.0",
+   "path": "raw/color/Potato___Early_blight/d03ee4f8-b77d-4f0f-8d13-d0a019a37a66___RS_Early.B 6970.JPG",
+   "sha": "4d922911dc449f0310a1c57baf216acb929a00f8",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::204.0",
+   "path": "raw/color/Potato___Early_blight/aa7e5986-6fa1-4b25-9861-cbae56886280___RS_Early.B 8545.JPG",
+   "sha": "fb84621de9a56a26a50a043a9ed0f795571756bb",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::222.0",
+   "path": "raw/color/Potato___Early_blight/a9659799-4093-4d84-855e-2f4382729c01___RS_Early.B 8784.JPG",
+   "sha": "644b4525ec570b95c796d1afc24e4d8826b4c05f",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::127.0",
+   "path": "raw/color/Potato___Early_blight/1e671694-5713-4568-b8ad-06f15688d25e___RS_Early.B 7659.JPG",
+   "sha": "8a5072a87894263201f6a073149bd5ea2d9de189",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::186.0",
+   "path": "raw/color/Potato___Early_blight/22b28f50-4141-4ca7-be3f-ccb1c521c2df___RS_Early.B 8285.JPG",
+   "sha": "4b6739ed431ef34294efadd4fad4f346b7bc804f",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::117.0",
+   "path": "raw/color/Potato___Early_blight/73d47ccd-4f15-4d93-90d1-5c35dbedd91e___RS_Early.B 7567.JPG",
+   "sha": "70048fff895ba90239fb84f009e096199d0c50b8",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::226.0",
+   "path": "raw/color/Potato___Early_blight/a85029ca-881b-45a8-bb64-d8c77492a49d___RS_Early.B 8833.JPG",
+   "sha": "03bcaf7953e5fe2238d6fd0faa119450bf93a078",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::167.0",
+   "path": "raw/color/Potato___Early_blight/1131b92e-ef46-441e-ac5f-c18ac09bf69a___RS_Early.B 8064.JPG",
+   "sha": "a280c138d0c93d3aa83a4b66c6af9eef0adaa28b",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::243.0",
+   "path": "raw/color/Potato___Early_blight/c42b5e69-2673-42ef-8e14-a785fea3aad6___RS_Early.B 9107.JPG",
+   "sha": "6aa961c1dcacad076bce8fe17bddc1e3094927fa",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::241.0",
+   "path": "raw/color/Potato___Early_blight/bb3d6df0-683e-4f04-afaf-277a36edad6c___RS_Early.B 9070.JPG",
+   "sha": "87724c66cc01502b5fcb99ea6a87fcaa7fcb81e1",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::182.0",
+   "path": "raw/color/Potato___Early_blight/7a8f295d-dc08-4a25-ba7a-28995729b6b6___RS_Early.B 8243.JPG",
+   "sha": "785df529eac8d75e1d775d5764a7eeb6134eb25c",
+   "split": "test"
+  },
+  {
+   "label": "Early_blight",
+   "group": "Potato___Early_blight:::231.0",
+   "path": "raw/color/Potato___Early_blight/b472654c-a32f-4c8f-b424-da6e415febf9___RS_Early.B 8930.JPG",
+   "sha": "c321ca35bf89fb6fc548eadd45375fbb3536d00e",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::107.0",
+   "path": "raw/color/Potato___Late_blight/f46c0317-fc28-4b5b-a09d-b52ef54fae67___RS_LB 3889.JPG",
+   "sha": "767b601db5bf66271be7b99cec0791f1816c0b60",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::165.0",
+   "path": "raw/color/Potato___Late_blight/d7e7afff-cb91-4209-bf42-ce579f273cce___RS_LB 4468.JPG",
+   "sha": "85bb2fdc7ace7ae07c5199cd4120b7af61a2ac24",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::34.0",
+   "path": "raw/color/Potato___Late_blight/d4463dcb-ae91-4329-8c6d-6da1eecbaaac___RS_LB 2788.JPG",
+   "sha": "5b581d880cdac47f6f1adf2ac927f1fae6db5c1c",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::5.0",
+   "path": "raw/color/Potato___Late_blight/8f80caee-38ed-4b49-9596-6f66c3cb9c1b___RS_LB 2535.JPG",
+   "sha": "18ada9cb43c42a9970b05e724b1da2d3cd320a19",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::131.0",
+   "path": "raw/color/Potato___Late_blight/2482a11a-46b1-4e06-9b5c-4af0089b3259___RS_LB 4087.JPG",
+   "sha": "8eca1a72a16d500b06571f00e9bcc27d41f02658",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::205.0",
+   "path": "raw/color/Potato___Late_blight/0b2bdc8e-90fd-4bb4-bedb-485502fe8a96___RS_LB 4906.JPG",
+   "sha": "8b0e4e8fecdab2a0b44d23e6a6583a70c9559c22",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::184.0",
+   "path": "raw/color/Potato___Late_blight/6f88dbd4-3e54-47ae-850a-0e9c7d9d700d___RS_LB 4737.JPG",
+   "sha": "dfa91a554283dd1feb41d786fcf0821420c24759",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::28.0",
+   "path": "raw/color/Potato___Late_blight/1c6412c9-45ce-4814-af8d-274f4e3c9c4e___RS_LB 2746.JPG",
+   "sha": "7fe1602112ac9dfdd87b06dedee96e7f45f287d9",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::97.0",
+   "path": "raw/color/Potato___Late_blight/2958c571-a4f9-40b3-a091-0f37c4822932___RS_LB 3325.JPG",
+   "sha": "5f360f0c83fafc2868cefeb9c49373e9074ed1b8",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::56.0",
+   "path": "raw/color/Potato___Late_blight/bc53f0fd-df00-42c6-ad50-aef25d2c6f7a___RS_LB 2954.JPG",
+   "sha": "b1abba0c62c864c5b956c80d66c04a0a01353f05",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::120.0",
+   "path": "raw/color/Potato___Late_blight/6033f0b2-48e7-411c-a39b-86297f412c19___RS_LB 4020.JPG",
+   "sha": "315125f72c7dd2c117184afdfd9761a313c1a11b",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::203.0",
+   "path": "raw/color/Potato___Late_blight/8f93f47b-2ee7-482b-9e18-20af5eb98d79___RS_LB 4889.JPG",
+   "sha": "e82cc3f0fd1da7287fab54a69740041f96d23ad4",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::237.0",
+   "path": "raw/color/Potato___Late_blight/031c39d3-9a91-4e81-85ac-b36512133b0a___RS_LB 5220.JPG",
+   "sha": "8b77f98de04353bf8988789d3d38b52b9a674b69",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::213.0",
+   "path": "raw/color/Potato___Late_blight/b5442887-db0b-4b94-a6f1-18505731a599___RS_LB 4969.JPG",
+   "sha": "1d8c71714db24f5f01179c58555094ff66ec02bb",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::239.0",
+   "path": "raw/color/Potato___Late_blight/c008d8a7-aa55-400b-ad6c-f4fd7654c516___RS_LB 5242.JPG",
+   "sha": "5b2e97a8b2c0c4338179a3d96f90b823a2542352",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::102.0",
+   "path": "raw/color/Potato___Late_blight/b6ad95ed-8f05-42a1-ac35-581696454497___RS_LB 3855.JPG",
+   "sha": "b274ea4e1f6a8dc9d21be543296b68eecb3a9eae",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::217.0",
+   "path": "raw/color/Potato___Late_blight/c6ecc36c-1886-4d2d-89aa-0e9e9dc7ba32___RS_LB 4997.JPG",
+   "sha": "59289544c4d70b44eda2525f3edea56eba3ad7ba",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::199.0",
+   "path": "raw/color/Potato___Late_blight/0acdc2b2-0dde-4073-8542-6fca275ab974___RS_LB 4857.JPG",
+   "sha": "876c6ccef9ea18ebf827ad2a7d86fbeb05b5e119",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::231.0",
+   "path": "raw/color/Potato___Late_blight/f4e0bb0f-5f98-497c-a090-4e4c47f6707b___RS_LB 5153.JPG",
+   "sha": "e0af3601bf02845f2dfcbbf59434c811d76d85c8",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::185.0",
+   "path": "raw/color/Potato___Late_blight/82967117-2bcc-4949-b060-738e7b66b755___RS_LB 4744.JPG",
+   "sha": "f2a42af787613743b9b5efd9c33d913c430bbe77",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::242.0",
+   "path": "raw/color/Potato___Late_blight/38d82b6e-16ec-4ac6-b42f-29ff524b4e43___RS_LB 5269.JPG",
+   "sha": "f474cc23d7389f85a750049c564663403230b121",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::70.0",
+   "path": "raw/color/Potato___Late_blight/ea542556-e7f6-416c-8451-149916f4574e___RS_LB 3086.JPG",
+   "sha": "959c2352f3f8ccaa712d1d6dd9a9b4b3dee53c6b",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::225.0",
+   "path": "raw/color/Potato___Late_blight/9e38f130-d8bb-4872-9e46-f43c7d0877c7___RS_LB 5096.JPG",
+   "sha": "646aad6caf6136728a706e4a2ab6273b0df370e8",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::78.0",
+   "path": "raw/color/Potato___Late_blight/1f560f09-0b70-40c9-b907-4cac9ba47b8d___RS_LB 3184.JPG",
+   "sha": "c9563ca995394f13cb33db485741bfcdfbf78d7b",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::48.0",
+   "path": "raw/color/Potato___Late_blight/2122118e-02ee-452b-864c-adf36ed5ce9c___RS_LB 2890.JPG",
+   "sha": "61e9f9ec466f0be91941b90eee35e315bf932fa4",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::2.0",
+   "path": "raw/color/Potato___Late_blight/97a903b7-9b9b-4014-9052-a284f21bfd53___RS_LB 2511.JPG",
+   "sha": "616c4a066f540d7ca36b2f2b5dcd1f29711145f6",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::19.0",
+   "path": "raw/color/Potato___Late_blight/b4e52186-de58-4c06-bbd2-2fb3dbeda13e___RS_LB 2655.JPG",
+   "sha": "5ce64dc1adb659c3dcf5099e0ea48dd304cba3be",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::14.0",
+   "path": "raw/color/Potato___Late_blight/d1ae329b-19bc-40c3-afb1-404ecf3c98ee___RS_LB 2613.JPG",
+   "sha": "cf9b0d4e90027ca8879129e0f459020f2240cad3",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::111.0",
+   "path": "raw/color/Potato___Late_blight/cb4fe901-5ca8-43e9-9a4f-3b9bf34ea364___RS_LB 3943.JPG",
+   "sha": "6aa6b710f5a8432df556f2b59e91ba48b8ec6acd",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::7.0",
+   "path": "raw/color/Potato___Late_blight/1b8f80ae-38a2-4d08-ae92-f80ff4459a73___RS_LB 2554.JPG",
+   "sha": "291b784d87c52633560a7465c887256cee8dae2e",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::123.0",
+   "path": "raw/color/Potato___Late_blight/6f2f2f80-80f5-4f0b-86f6-a0d9b0fa4cbc___RS_LB 4034.JPG",
+   "sha": "c1aa60317ac36c39f5f2fb25beac241c2f2a00ba",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::62.0",
+   "path": "raw/color/Potato___Late_blight/29d49eb8-84d0-402d-9f00-c1149b8b3e16___RS_LB 3031.JPG",
+   "sha": "983741c3300aeca96186bbf99b0574b42d374ad3",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::127.0",
+   "path": "raw/color/Potato___Late_blight/580e8c49-3b1c-46d2-b3f4-68f0b3de0d77___RS_LB 4063.JPG",
+   "sha": "a00c7c21a3228e9b651e71a3f5c33cbdcb00b389",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::186.0",
+   "path": "raw/color/Potato___Late_blight/0396e413-e165-427a-ba72-04cbae7b8ab0___RS_LB 4751.JPG",
+   "sha": "99f4c198016f6ad6e1ab8cffefc43ee2752213c5",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::134.0",
+   "path": "raw/color/Potato___Late_blight/4f138229-2f00-4374-9c16-3732660bf011___RS_LB 4105.JPG",
+   "sha": "bc1b0db350624bfd504b4d5a7bafb178993fca31",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::9.0",
+   "path": "raw/color/Potato___Late_blight/2b7f92a9-9bd8-4461-9588-ab98abf54be0___RS_LB 2575.JPG",
+   "sha": "bd91f96b6070db7439a19e2d963dc0fcb7ac768c",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::136.0",
+   "path": "raw/color/Potato___Late_blight/718aefec-0eba-48fe-9798-f45d3d24fade___RS_LB 4119.JPG",
+   "sha": "69abccbd24de4b93bbab29f159d69665e882a4a0",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::84.0",
+   "path": "raw/color/Potato___Late_blight/04ce7b2d-5e41-43c6-9e11-e1bc4f5e4cca___RS_LB 3224.JPG",
+   "sha": "4d4f85171c7af8ada53249b977203e1c2ff4088f",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::212.0",
+   "path": "raw/color/Potato___Late_blight/e2ce6696-9f6e-445c-a6c6-c765d659447a___RS_LB 4960.JPG",
+   "sha": "9d95bb9a66ab64eefc4d9fd713667e3e0bda1028",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::128.0",
+   "path": "raw/color/Potato___Late_blight/8f634ae3-010a-4a08-aae9-2aa43bc73a0a___RS_LB 4069.JPG",
+   "sha": "e56e6e42bf8e8fab65eb92e3659fa9716246d168",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::51.0",
+   "path": "raw/color/Potato___Late_blight/fb61ea12-3f1a-4ea3-911b-d830eeb74717___RS_LB 2914.JPG",
+   "sha": "e5ccd7b779386d63d03121923e96620cea8ce782",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::189.0",
+   "path": "raw/color/Potato___Late_blight/c18a017c-262c-41ca-93f3-8fc97ffd7043___RS_LB 4770.JPG",
+   "sha": "47ee77dac6464be24c3b69a2b725fc5e87802c6e",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::236.0",
+   "path": "raw/color/Potato___Late_blight/e4a264b9-fbae-4f38-86ce-d0a7d70e92e1___RS_LB 5211.JPG",
+   "sha": "a7ac8911b99bb91b6ff36373b68c52fa727ecc74",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::215.0",
+   "path": "raw/color/Potato___Late_blight/14b29609-0bde-4d56-ac07-5db1b6df6fce___RS_LB 4983.JPG",
+   "sha": "a1937b525443ad1c54fe48976b028bc373b551fe",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::161.0",
+   "path": "raw/color/Potato___Late_blight/9caba61f-ea63-4ea5-9d85-1f22b6a1a006___RS_LB 4451.JPG",
+   "sha": "f82a9594f2eaa3c4791583c5ec61ba3dd106a4b3",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::82.0",
+   "path": "raw/color/Potato___Late_blight/07fea080-7f6b-48e9-b6b5-10d7daf57610___RS_LB 3210.JPG",
+   "sha": "01861d6ecb309fe3156ffb1b8c1d8ff087983dd1",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::140.0",
+   "path": "raw/color/Potato___Late_blight/87681326-2843-4e63-9042-602b08a98a66___RS_LB 4145.JPG",
+   "sha": "43d445cc7b1b37f2a7e48a7d55cfa7f054d799fa",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::69.0",
+   "path": "raw/color/Potato___Late_blight/e12ede80-8428-4424-b95d-5d3267d112a8___RS_LB 3079.JPG",
+   "sha": "4a57f4b780e3a60cc31b4fa44f8df9cff2ecb16f",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::113.0",
+   "path": "raw/color/Potato___Late_blight/94ebce3c-2945-44a4-aa81-1abe8e4beea2___RS_LB 3953.JPG",
+   "sha": "8a1b3d394a8cc9a3869a147434897cdcb3ece205",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::11.0",
+   "path": "raw/color/Potato___Late_blight/ec958877-f479-4c8c-a947-3686039f8921___RS_LB 2587.JPG",
+   "sha": "c6a6976d5917060b4cb40f477e804c50d5d9ea39",
+   "split": "train"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::232.0",
+   "path": "raw/color/Potato___Late_blight/b9aecfc3-98d5-467a-8773-ee2905918c71___RS_LB 5161.JPG",
+   "sha": "269f179cf0a385a29e0e009276bb93086323eed0",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::112.0",
+   "path": "raw/color/Potato___Late_blight/7d885e39-d832-473f-bf81-c22855e481c3___RS_LB 3946.JPG",
+   "sha": "99082a5bfd23e09ab16aee3b6e99ab18053c5b8c",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::141.0",
+   "path": "raw/color/Potato___Late_blight/df40ffa7-8efd-4720-8786-a30b9011dcfc___RS_LB 4150.JPG",
+   "sha": "a270497c8bd673726c07d0e246c343162bf6f717",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::52.0",
+   "path": "raw/color/Potato___Late_blight/c16b698a-77b9-48f7-943a-457d475242ef___RS_LB 2918.JPG",
+   "sha": "156de34b8da72008f761215b9080f875b09886de",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::137.0",
+   "path": "raw/color/Potato___Late_blight/6af65e0d-c1a5-4a28-9ecb-19e7e6d91a70___RS_LB 4128.JPG",
+   "sha": "2712bd335a34e073720df6638f8bfa43c334c76e",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::167.0",
+   "path": "raw/color/Potato___Late_blight/00b1f292-23dd-44d4-aad3-c1ffb6a6ad5a___RS_LB 4479.JPG",
+   "sha": "1975d5bb3f7e52532fbc4d0809bccfd3d32d0daf",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::162.0",
+   "path": "raw/color/Potato___Late_blight/71cbb155-74cd-42f9-97ac-abca4a10ad79___RS_LB 4456.JPG",
+   "sha": "07c4d552a42dee30a36a225ea4a959703ff9e19f",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::116.0",
+   "path": "raw/color/Potato___Late_blight/57980690-2488-4715-ae89-84e84d17ee10___RS_LB 3978.JPG",
+   "sha": "96f8df7762f410cf4843b44ced86b8e770c2995f",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::219.0",
+   "path": "raw/color/Potato___Late_blight/83f821e6-0924-4bbe-8977-0e11c220aed0___RS_LB 5011.JPG",
+   "sha": "8dc0fd2e5839f65a937edc68d32d06d1ec4f2656",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::80.0",
+   "path": "raw/color/Potato___Late_blight/19323229-6fdc-4231-bd3e-a46ddcff2111___RS_LB 3196.JPG",
+   "sha": "8c627f6bcb7dff883db0eff6bf002a8a1a1584e6",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::122.0",
+   "path": "raw/color/Potato___Late_blight/9dae6946-8d64-403b-bc51-b1b58cf8050b___RS_LB 4028.JPG",
+   "sha": "2957e7924ddafdc20c3fdaf27a0cdc239160e1e1",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::233.0",
+   "path": "raw/color/Potato___Late_blight/84e85005-c647-4381-8762-c487074c9571___RS_LB 5186.JPG",
+   "sha": "ef8618fe3cc516c819597d294156ecedc76b1425",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::25.0",
+   "path": "raw/color/Potato___Late_blight/1562e8f9-f2d1-43b3-8deb-6b1687bd20dc___RS_LB 2726.JPG",
+   "sha": "50b0ad105f3c935a2c4f06bd3d0ceca1c23e16ae",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::249.0",
+   "path": "raw/color/Potato___Late_blight/ae5b08fa-25b7-4006-8b1b-2415356b3847___RS_LB 5453.JPG",
+   "sha": "9c73b6a7ac919d57817c7215b319f7119cceedc3",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::3.0",
+   "path": "raw/color/Potato___Late_blight/14691d2b-446b-4f0e-921b-60d3b76cbf03___RS_LB 2518.JPG",
+   "sha": "26f2767206baa525335a65bd80ece3a907bd7dc3",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::50.0",
+   "path": "raw/color/Potato___Late_blight/3f0fd699-1ce7-437e-a899-662a51d59974___RS_LB 2904.JPG",
+   "sha": "2eba52dfe271e95ce71b9bfaab65965b55485091",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::67.0",
+   "path": "raw/color/Potato___Late_blight/8137ed93-0e40-4bcd-9da7-f69ad5a08cd5___RS_LB 3059.JPG",
+   "sha": "aa457d37007ffda97c4a8a44d219d6359ea87998",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::45.0",
+   "path": "raw/color/Potato___Late_blight/ba15e1af-3f3a-4eef-8be1-4f0a221444fd___RS_LB 2866.JPG",
+   "sha": "f1bf863e530f0d9e5064220f30fbfb94dc22aa70",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::204.0",
+   "path": "raw/color/Potato___Late_blight/afc0f88e-8a22-44d1-8575-8945058360c7___RS_LB 4895.JPG",
+   "sha": "7aee2706bd7c5bac2596543f0c5c98f9a232dab3",
+   "split": "test"
+  },
+  {
+   "label": "Late_blight",
+   "group": "Potato___Late_blight:::248.0",
+   "path": "raw/color/Potato___Late_blight/31b2a640-4063-41f1-97c5-03ceca0ce131___RS_LB 5439.JPG",
+   "sha": "98da64a43627a7780c9a16d1e028ba4ed56d26c0",
+   "split": "test"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::33.0",
+   "path": "raw/color/Potato___healthy/14484ea5-9c34-427c-abe4-2743265aced0___RS_HL 4204.JPG",
+   "sha": "f7903423319161376d58c04d7fa8239d563b04b9",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::5.0",
+   "path": "raw/color/Potato___healthy/5fcbde8f-52af-4963-b324-ff7f4dd6bd4c___RS_HL 1762.JPG",
+   "sha": "7ff340a4b126b600e33bf973eaffc9d2aed60307",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::6.0",
+   "path": "raw/color/Potato___healthy/c548fe0e-21c2-4241-b806-1e438a1213bd___RS_HL 1770.JPG",
+   "sha": "c60c122131715b69a5a259ff4bdc56989f4f2ec0",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::16.0",
+   "path": "raw/color/Potato___healthy/7e6c8297-dfe1-4826-826e-01d696cc263b___RS_HL 1863.JPG",
+   "sha": "2ea8c997e5026a3f93e39c73d62e063d3f34cc43",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::2.0",
+   "path": "raw/color/Potato___healthy/3f369e63-81eb-4194-a145-df9ed91abc5d___RS_HL 1745.JPG",
+   "sha": "fde5fb5a436d856093e174150401f7f3208d58d1",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::31.0",
+   "path": "raw/color/Potato___healthy/b0fe9fe9-52e7-40e4-b4c0-769f1a0c7fb9___RS_HL 4175.JPG",
+   "sha": "059977fcea19d3239a4e9b5790deb0fd7a5fc23f",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::22.0",
+   "path": "raw/color/Potato___healthy/30937333-8898-4634-8c00-af57d3020ba6___RS_HL 1922.JPG",
+   "sha": "667cb61973a3832c2744936b28a73772e89aa984",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::18.0",
+   "path": "raw/color/Potato___healthy/415ac4a2-8f16-4052-880e-1e1f208965f0___RS_HL 1884.JPG",
+   "sha": "e23e3789748331d6b47ea543dfbdf890b51da2bc",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::1.0",
+   "path": "raw/color/Potato___healthy/b42621c3-f751-46e1-a8d2-83ed85b90554___RS_HL 1740.JPG",
+   "sha": "2d0b26ed4beeb93425696b7824af5b8117e0049a",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::7.0",
+   "path": "raw/color/Potato___healthy/369479a9-3c28-4d77-8731-9ae54e719af3___RS_HL 1785.JPG",
+   "sha": "0e04b6a8bb9573f242e9b0946feb8834096a22b2",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::12.0",
+   "path": "raw/color/Potato___healthy/d227e4c8-e203-4aa4-b813-25b96baa2869___RS_HL 1831.JPG",
+   "sha": "780810b283a4e7e66c1aacc2724d32fd8a65fb20",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::26.0",
+   "path": "raw/color/Potato___healthy/f30983c0-6e20-43cc-8672-4622ca34c830___RS_HL 1949.JPG",
+   "sha": "582b2cba6ec4c318658139df341a3c78b1c8de57",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::36.0",
+   "path": "raw/color/Potato___healthy/a3ec91aa-8503-4711-a912-0d1427e25686___RS_HL 5409.JPG",
+   "sha": "bc1190383bc869689fdde9a6424a212b3760f120",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::34.0",
+   "path": "raw/color/Potato___healthy/533abd3a-3e1d-42d0-ae9c-5189282b78af___RS_HL 5369.JPG",
+   "sha": "ed83038b4bcf0748e2efe999cbe75cd050d0cab8",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::14.0",
+   "path": "raw/color/Potato___healthy/875d6ded-5f01-495c-a945-ad2e17f87f91___RS_HL 1848.JPG",
+   "sha": "a8f7eeb3b9ac9fc87107eaa31ca3f3f1a202e99c",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::24.0",
+   "path": "raw/color/Potato___healthy/929107f1-4ae9-4dae-8319-ae7cf4804236___RS_HL 1932.JPG",
+   "sha": "bcecb9b20c72dc5815553159b9123396a909435b",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::37.0",
+   "path": "raw/color/Potato___healthy/5a3fc4bb-a78c-4276-8934-f0b037ffb860___RS_HL 5412.JPG",
+   "sha": "54b00cef8b0e5e7af86758923845114d2a0ce5e8",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::28.0",
+   "path": "raw/color/Potato___healthy/43fd6ace-3712-494a-9aba-de5482d22561___RS_HL 1968.JPG",
+   "sha": "f97cd21eb0a14ee4fae13234f0d0730785c9365c",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::20.0",
+   "path": "raw/color/Potato___healthy/2e0b8b4b-e900-408b-b760-730690bbd382___RS_HL 1901.JPG",
+   "sha": "c09bf268f2a3a1ba49e05081d3b6d6cec4823440",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::9.0",
+   "path": "raw/color/Potato___healthy/5df30492-0b54-474d-8883-bba9474ca88f___RS_HL 1801.JPG",
+   "sha": "84f6d8ea258b6a655c192031708bba191a3d6d3d",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::27.0",
+   "path": "raw/color/Potato___healthy/1ae826e2-5148-47bd-a44c-711ec9cc9c75___RS_HL 1954.JPG",
+   "sha": "edb41d72773ebceea93c76baf6cc89573623d0fa",
+   "split": "train"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::19.0",
+   "path": "raw/color/Potato___healthy/923d4cc3-021a-4bcd-9f5f-1d6f69e4ad33___RS_HL 1888.JPG",
+   "sha": "c923d7e0805015b0590b306d6b82cb2c80b64823",
+   "split": "test"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::8.0",
+   "path": "raw/color/Potato___healthy/5cb360dd-5c17-4c57-b31d-97cd8dd8d0bd___RS_HL 1797.JPG",
+   "sha": "6d32413524f658cc4e70149d3a54d64e9bd82b14",
+   "split": "test"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::10.0",
+   "path": "raw/color/Potato___healthy/7bfda067-6e35-4af5-a9c4-4b3b5f357871___RS_HL 1813.JPG",
+   "sha": "8ca0176e2dee9cb38b1f86d3dfc443ae725c01f5",
+   "split": "test"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::30.0",
+   "path": "raw/color/Potato___healthy/f0fdde26-78b4-46f0-9eb8-7c2a743d34aa___RS_HL 4165.JPG",
+   "sha": "6dcfb71af052843d0de17b5232292c4e666f41a6",
+   "split": "test"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::13.0",
+   "path": "raw/color/Potato___healthy/dbe4f332-9189-4b76-b30c-f0c9a55e48d3___RS_HL 1841.JPG",
+   "sha": "19f966aa0eb21f91d59332f6f3fa4642df20e2aa",
+   "split": "test"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::29.0",
+   "path": "raw/color/Potato___healthy/31a09d39-6791-4ecb-8f44-af2ed85dbd33___RS_HL 1970.JPG",
+   "sha": "3a4b1df60a3fc6193916256c779c860b4428024a",
+   "split": "test"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::11.0",
+   "path": "raw/color/Potato___healthy/f4b5ec24-d318-4309-8294-9126450d5d7f___RS_HL 1824.JPG",
+   "sha": "3bbdc4e63e28c1cf826a19006e51e99e0b3db19e",
+   "split": "test"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::38.0",
+   "path": "raw/color/Potato___healthy/762672f4-17e6-4fd6-84f1-3bcb091b3ca5___RS_HL 5417.JPG",
+   "sha": "3f4082ce71e23e78ba023739d6b769b28a65645b",
+   "split": "test"
+  },
+  {
+   "label": "healthy",
+   "group": "Potato___healthy:::17.0",
+   "path": "raw/color/Potato___healthy/d325e580-5faa-4aea-927d-2700f52cc343___RS_HL 1872.JPG",
+   "sha": "b4cdbde988fc4f0eb85597cfec26760c1191bbe0",
+   "split": "test"
+  }
+ ]
+}
