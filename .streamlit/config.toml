@@ -1,9 +1,18 @@
 [theme]
-primaryColor = "#2e7d32"
-backgroundColor = "#ffffff"
-secondaryBackgroundColor = "#f9fbe7"
-textColor = "#1a1a1a"
+base = "light"
+primaryColor = "#087A73"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EFF6F5"
+textColor = "#112E40"
 font = "sans serif"
 
 [server]
-maxUploadSize = 10
+headless = true
+maxUploadSize = 5
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[global]
+developmentMode = false
