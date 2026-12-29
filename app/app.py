@@ -295,8 +295,11 @@ def load_model():
         nn.Dropout(0.3), nn.Linear(2048,256),
         nn.ReLU(), nn.Dropout(0.2), nn.Linear(256,3)
     )
-    if os.path.exists("models/resnet50_potato.pth"):
-        m.load_state_dict(torch.load("models/resnet50_potato.pth", map_location="cpu"))
+    path = "models/resnet50_potato.pth"
+    if not os.path.isfile(path):
+        st.error("Prediction unavailable. Supply the trained ResNet50 checkpoint first.")
+        st.stop()
+    m.load_state_dict(torch.load(path, map_location="cpu", weights_only=True), strict=True)
     return m.eval()
 
 TF = transforms.Compose([
@@ -350,6 +353,7 @@ st.markdown(f"""
   <div class="ql-badge">Quantum-Classical · Plant Bioinformatics</div>
 </div>""", unsafe_allow_html=True)
 
+st.warning("Historical benchmark figures use a pooled split with possible duplicate images. Scores await reassessment. Image predictions use the separate ResNet50 model.")
 nav_cols = st.columns(len(PAGES))
 for col, p in zip(nav_cols, PAGES):
     with col:
@@ -584,7 +588,7 @@ elif pg == "Quantum & KTA":
     <div class="ql-hero">
       <div class="ql-hero-eyebrow">Quantum Machine Learning · KTA Analysis</div>
       <h1 class="ql-hero-title">Quantum kernels.<br><em>KTA predicts all.</em></h1>
-      <p class="ql-hero-sub">Three quantum feature maps compared systematically. Kernel Target Alignment achieves r = 0.996 with classification accuracy — and identifies barren plateau collapse in ZZFeatureMap. First reported for agricultural quantum classification.</p>
+          <p class="ql-hero-sub">Exploratory comparison of three simulated quantum feature maps.</p>
     </div>""", unsafe_allow_html=True)
 
     st.markdown('<div class="ql-content">', unsafe_allow_html=True)
@@ -604,7 +608,7 @@ elif pg == "Quantum & KTA":
       <div class="ql-metric">
         <div class="ql-metric-lbl">QSVM ZZ</div>
         <div class="ql-metric-val" style="color:#dc2626">53.33%</div>
-        <div class="ql-metric-sub">KTA = 0.2000 · barren plateau</div>
+        <div class="ql-metric-sub">KTA = 0.2000 · low variation</div>
       </div>
       <div class="ql-metric">
         <div class="ql-metric-lbl">KTA–accuracy r</div>
@@ -615,7 +619,7 @@ elif pg == "Quantum & KTA":
 
     tab = st.radio(
         "Select quantum analysis view",
-        ["KTA Scatter · Hero Figure", "Kernel Matrices · Barren Plateau", "Kernel Accuracy", "Fair Comparison", "KTA Summary Table"],
+        ["KTA Scatter · Hero Figure", "Kernel Matrices · Kernel Spread", "Kernel Accuracy", "Historical comparison", "KTA Summary Table"],
         horizontal=True,
         label_visibility="collapsed"
     )
@@ -625,19 +629,19 @@ elif pg == "Quantum & KTA":
     if tab == "KTA Scatter · Hero Figure":
         st.markdown('<p class="ql-label">Primary scientific contribution — KTA predicts QSVM accuracy (r = 0.996)</p>', unsafe_allow_html=True)
         safe("results/kta/kta_vs_accuracy.png")
-        st.markdown('<p class="ql-figcap"><strong>Fig 8.</strong> Kernel Target Alignment versus classification accuracy for three quantum feature maps. Pearson r = 0.996. PauliX: KTA 0.6389 → 90.00%. Z: KTA 0.6196 → 85.00%. ZZ: KTA 0.2000 → 53.33%. First application of KTA to quantum kernel selection in plant pathology.</p>', unsafe_allow_html=True)
+        st.markdown('<p class="ql-figcap"><strong>Fig 8.</strong> Kernel Target Alignment versus classification accuracy for three quantum feature maps. Pearson r = 0.996. PauliX: KTA 0.6389 → 90.00%. Z: KTA 0.6196 → 85.00%. ZZ: KTA 0.2000 → 53.33%.</p>', unsafe_allow_html=True)
         st.markdown("""
         <div class="ql-insight">
-          <strong>Novel contribution:</strong> KTA demonstrates near-perfect predictive validity for QSVM classification performance in plant pathology image data (r = 0.996), confirming it as a reliable, computationally efficient training-free kernel selection criterion. Computing KTA requires minutes; computing QSVM accuracy requires hours per kernel. This result provides the first principled framework for quantum kernel selection in agricultural bioinformatics.
+          <strong>Interpretation</strong> The correlation covers only three kernels and cannot establish predictive validity.
         </div>""", unsafe_allow_html=True)
 
-    elif tab == "Kernel Matrices · Barren Plateau":
-        st.markdown('<p class="ql-label">Quantum kernel matrices — barren plateau identified in ZZFeatureMap</p>', unsafe_allow_html=True)
+    elif tab == "Kernel Matrices · Kernel Spread":
+        st.markdown('<p class="ql-label">Quantum kernel matrices — low variation in ZZFeatureMap</p>', unsafe_allow_html=True)
         safe("results/kta/kernel_matrices.png")
-        st.markdown('<p class="ql-figcap"><strong>Fig 9.</strong> Quantum kernel matrices K(xᵢ, xⱼ) for Z (left), ZZ (centre), and PauliX (right) feature maps computed on n=90 samples. ZZ matrix is near-uniform (off-diagonal std = 0.0037) — a hallmark of barren plateau collapse. Z and PauliX show structured off-diagonal variation (std = 0.1906 and 0.2348 respectively).</p>', unsafe_allow_html=True)
+        st.markdown('<p class="ql-figcap"><strong>Fig 9.</strong> Quantum kernel matrices K(xᵢ, xⱼ) for Z (left), ZZ (centre), and PauliX (right) feature maps computed on n=90 samples. ZZ matrix is near-uniform (off-diagonal std = 0.0037). Z and PauliX show structured off-diagonal variation (std = 0.1906 and 0.2348 respectively).</p>', unsafe_allow_html=True)
         st.markdown("""
         <div class="ql-insight">
-          <strong>Barren plateau finding (novel):</strong> ZZFeatureMap off-diagonal standard deviation = 0.0037, consistent with barren plateau collapse described by McClean et al. (2018). Excessive two-qubit ZZ entanglement causes all input pairs to map to indistinguishable quantum states — the kernel matrix loses all discriminative structure and the SVM defaults to near-random classification (53.33%). First reported for agricultural image classification.
+          <strong>Kernel spread</strong> The observed off-diagonal standard deviation of 0.0037 indicates limited variation. Gradient behaviour was not measured.
         </div>""", unsafe_allow_html=True)
 
     elif tab == "Kernel Accuracy":
@@ -651,25 +655,25 @@ elif pg == "Quantum & KTA":
             safe("results/quantum/confusion_matrices_qsvm.png")
             st.markdown('<p class="ql-figcap"><strong>Fig 11.</strong> ZZ kernel confusion matrix shows systematic collapse toward Early Blight prediction — Healthy F1 = 0.00. PauliX achieves macro F1 = 0.90 across all three classes.</p>', unsafe_allow_html=True)
 
-    elif tab == "Fair Comparison":
-        st.markdown('<p class="ql-label">Fair comparison — classical vs quantum at identical sample size (n=150 train, n=60 test)</p>', unsafe_allow_html=True)
+    elif tab == "Historical comparison":
+        st.markdown('<p class="ql-label">Historical comparison — classical vs quantum at identical sample size (n=150 train, n=60 test)</p>', unsafe_allow_html=True)
         safe("results/kta/kta_summary_table.png")
-        st.markdown('<p class="ql-figcap"><strong>Fig 12.</strong> Fair comparison with identical training (n=150) and test (n=60) sets, identical 9 PCA features. At equal sample size: QSVM-PauliX 90.00% = SVM-RBF 90.00%. Confidence intervals overlap across all quantum and classical kernels, confirming quantum feasibility (not advantage) at this scale.</p>', unsafe_allow_html=True)
+        st.markdown('<p class="ql-figcap"><strong>Fig 12.</strong> Historical comparison with identical training (n=150) and test (n=60) sets, identical 9 PCA features. At equal sample size: QSVM-PauliX 90.00% = SVM-RBF 90.00%. The historical pooled split limits interpretation.</p>', unsafe_allow_html=True)
         st.markdown("""
         <div class="ql-insight">
-          <strong>Scientific precision:</strong> QSVM-PauliX matches SVM-RBF at equal sample size (both 90.00%). This demonstrates quantum <em>feasibility</em> not quantum <em>advantage</em>. Scaling quantum kernels to the full 2,152-sample dataset would require approximately 133 CPU-days under current simulation constraints.
+          <strong>Historical comparison</strong> Both scores were 90% in the original pooled split. Reassessment on separate partitions is pending.
         </div>""", unsafe_allow_html=True)
 
     elif tab == "KTA Summary Table":
         st.markdown('<p class="ql-label">KTA analysis summary — all quantum kernels</p>', unsafe_allow_html=True)
         safe("results/kta/kta_summary_table.png")
-        st.markdown('<p class="ql-figcap"><strong>Fig 13.</strong> KTA score, off-diagonal statistics, matrix rank, and kernel interpretation for Z, ZZ, and PauliX feature maps. ZZ rank deficit and near-zero off-diagonal variance confirm barren plateau.</p>', unsafe_allow_html=True)
+        st.markdown('<p class="ql-figcap"><strong>Fig 13.</strong> KTA score, off-diagonal statistics, matrix rank, and kernel interpretation for Z, ZZ, and PauliX feature maps. ZZ rank deficit and near-zero off-diagonal variance confirm low variation.</p>', unsafe_allow_html=True)
         st.markdown("""
         <table class="ql-table" style="margin-top:1rem">
           <thead><tr><th>Kernel</th><th>KTA Score</th><th>Accuracy</th><th>Off-diag Mean</th><th>Off-diag Std</th><th>Status</th></tr></thead>
           <tbody>
             <tr><td>Z Feature Map</td><td>0.6196</td><td>85.00%</td><td>0.4655</td><td>0.1906</td><td style="color:#16a34a;font-weight:600">Well-conditioned</td></tr>
-            <tr><td>ZZ Feature Map</td><td>0.2000</td><td>53.33%</td><td>0.0028</td><td>0.0037</td><td style="color:#dc2626;font-weight:600">Barren plateau</td></tr>
+            <tr><td>ZZ Feature Map</td><td>0.2000</td><td>53.33%</td><td>0.0028</td><td>0.0037</td><td style="color:#dc2626;font-weight:600">Low variation</td></tr>
             <tr><td>PauliX Feature Map</td><td class="bhigh">0.6389</td><td class="bhigh">90.00%</td><td>0.4252</td><td>0.2348</td><td style="color:#16a34a;font-weight:600">Well-conditioned</td></tr>
           </tbody>
         </table>""", unsafe_allow_html=True)
@@ -711,15 +715,15 @@ elif pg == "Explainability":
     elif tab == "CAM Activation Intensity":
         c1,c2 = st.columns([1,1])
         with c1:
-            st.markdown('<p class="ql-label">Novel metric — mean Grad-CAM activation intensity per disease class</p>', unsafe_allow_html=True)
+            st.markdown('<p class="ql-label">Exploratory metric — mean Grad-CAM activation intensity per disease class</p>', unsafe_allow_html=True)
             safe("results/gradcam/gradcam_intensity_analysis.png")
             st.markdown('<p class="ql-figcap"><strong>Fig 15.</strong> CAM Activation Intensity: mean Grad-CAM activation score across 20 representative images per class. Healthy: 0.271 · Early Blight: 0.231 · Late Blight: 0.187.</p>', unsafe_allow_html=True)
         with c2:
             st.markdown("""
             <div class="ql-card" style="margin-top:2.2rem">
-              <div class="ql-card-head">Novel Contribution</div>
+              <div class="ql-card-head">Exploratory measure</div>
               <div class="ql-card-body">
-                CAM Activation Intensity is a novel quantitative metric introduced in this study. It quantifies the mean spatial coherence of model attention per disease class.<br><br>
+                CAM Activation Intensity is an exploratory summary. It quantifies the mean spatial coherence of model attention per disease class.<br><br>
                 <strong>Healthy = highest intensity:</strong> uniform laminar features produce coherent, broad attention.<br><br>
                 <strong>Late Blight = lowest intensity:</strong> diffuse, rapidly spreading lesion morphology produces distributed attention that scores lower on spatial coherence.
               </div>
@@ -735,7 +739,7 @@ elif pg == "Explainability":
         st.markdown('<p class="ql-figcap"><strong>Fig 17.</strong> PC2 is the universal disease discriminator, encoding chromatic contrast between healthy green and necrotic brown tissue.</p>', unsafe_allow_html=True)
         st.markdown("""
         <div class="ql-insight">
-          <strong>Novel SHAP finding:</strong> Disease detection and health confirmation use fundamentally different PCA features. PC2 dominates disease classification. Healthy leaf classification uniquely relies on PC4 and PC5 (uniform texture and vascular regularity absent in diseased tissue). This feature asymmetry has not been previously reported.
+          <strong>Exploratory SHAP finding:</strong> Disease detection and health confirmation use fundamentally different PCA features. PC2 dominates disease classification. Healthy leaf classification uniquely relies on PC4 and PC5 (uniform texture and vascular regularity absent in diseased tissue). This feature asymmetry has not been previously reported.
         </div>""", unsafe_allow_html=True)
 
     elif tab == "SHAP · Per-Class Detail":
@@ -754,7 +758,7 @@ elif pg == "About":
     <div class="ql-hero">
       <div class="ql-hero-eyebrow">About this research</div>
       <h1 class="ql-hero-title">QuantaLeaf.<br><em>What was discovered.</em></h1>
-      <p class="ql-hero-sub">A quantum-classical hybrid AI framework for automated, interpretable potato leaf disease diagnosis. Five novel contributions. One published target. BS Bioinformatics Final Year Project.</p>
+          <p class="ql-hero-sub">BS Bioinformatics thesis on potato leaf classification with classical and simulated quantum models.</p>
     </div>""", unsafe_allow_html=True)
 
     st.markdown('<div class="ql-content">', unsafe_allow_html=True)
@@ -767,11 +771,11 @@ elif pg == "About":
           <div class="ql-card-head">Scientific contributions</div>
           <div class="ql-card-body">
             <ol style="margin:0;padding-left:1.2rem;line-height:2.2">
-              <li><strong>Quantum kernel comparison</strong> — First systematic Z, ZZ, PauliX comparison on plant pathology using ResNet50 deep features.</li>
-              <li><strong>KTA in plant pathology</strong> — First application of Kernel Target Alignment as a training-free kernel selection criterion. r = 0.996.</li>
-              <li><strong>Barren plateau identification</strong> — First visual and quantitative evidence of barren plateau collapse in ZZFeatureMap for agricultural classification. Off-diagonal std = 0.0037.</li>
-              <li><strong>Dual-XAI framework</strong> — Novel combination of Grad-CAM spatial + SHAP feature attribution for quantum-classical plant disease diagnosis.</li>
-              <li><strong>CAM Activation Intensity metric</strong> — Novel proxy for lesion spatial coherence per disease class.</li>
+          <li>Compared Z, ZZ and PauliX feature maps on ResNet50 representations.</li>
+          <li>Explored alignment across three example kernels.</li>
+          <li>Measured limited variation in the ZZ kernel matrix.</li>
+          <li>Explored Grad-CAM and SHAP explanations.</li>
+          <li>Summarised activation intensity by class.</li>
             </ol>
           </div>
         </div>
@@ -788,7 +792,7 @@ elif pg == "About":
           <div class="ql-card-body">
             <strong>Domain gap:</strong> All images from controlled laboratory conditions. Field performance estimated 30–60% lower (Mohanty et al., 2016).<br><br>
             <strong>Quantum sample size:</strong> n=60 test samples → 95% CIs span ~15 percentage points. Fine-grained quantum comparisons are statistically underpowered.<br><br>
-            <strong>No quantum advantage:</strong> QSVM-PauliX matches SVM-RBF at equal sample size. This project demonstrates quantum feasibility, not quantum advantage.<br><br>
+          <strong>Evaluation limit</strong> The historical comparison cannot establish quantum advantage.
             <strong>Scope:</strong> Computational phenomics / agricultural AI. No genomic, proteomic, or biochemical data incorporated — a deliberate scope constraint of a BS FYP.
           </div>
         </div>""", unsafe_allow_html=True)
@@ -811,11 +815,10 @@ elif pg == "About":
 
         st.markdown("""
         <div class="ql-card" style="margin-top:1rem">
-          <div class="ql-card-head">Publication target</div>
+          <div class="ql-card-head">Next evaluation</div>
           <div class="ql-card-body">
-            <strong>Computers and Electronics in Agriculture</strong><br>
-            Q1 · IF ≈ 8.0 · Elsevier<br><br>
-            Framing: KTA as quantum kernel selection criterion for agricultural classification + first barren plateau identification in plant pathology quantum ML.
+          Use independent image groups and report per-image results.
+          Review uncertainty across repeated samples.
           </div>
         </div>
         <div class="ql-card" style="margin-top:0.7rem">
