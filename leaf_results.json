@@ -1,0 +1,1554 @@
+{
+  "source": "7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+  "labels": [
+    "Early_blight",
+    "Late_blight",
+    "healthy"
+  ],
+  "scores": {
+    "RBF": {
+      "correct": 57,
+      "accuracy": 0.95,
+      "balanced_accuracy": 0.9642857142857143,
+      "confusion": [
+        [
+          27,
+          1,
+          0
+        ],
+        [
+          1,
+          26,
+          1
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    "RF": {
+      "correct": 54,
+      "accuracy": 0.9,
+      "balanced_accuracy": 0.7857142857142857,
+      "confusion": [
+        [
+          27,
+          1,
+          0
+        ],
+        [
+          3,
+          25,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ]
+    },
+    "KNN": {
+      "correct": 52,
+      "accuracy": 0.8666666666666667,
+      "balanced_accuracy": 0.6190476190476191,
+      "confusion": [
+        [
+          28,
+          0,
+          0
+        ],
+        [
+          3,
+          24,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ]
+      ]
+    },
+    "Z": {
+      "correct": 53,
+      "accuracy": 0.8833333333333333,
+      "balanced_accuracy": 0.6309523809523809,
+      "confusion": [
+        [
+          26,
+          2,
+          0
+        ],
+        [
+          1,
+          27,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ]
+      ]
+    },
+    "ZZ": {
+      "correct": 48,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5714285714285715,
+      "confusion": [
+        [
+          22,
+          6,
+          0
+        ],
+        [
+          2,
+          26,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ]
+      ]
+    },
+    "PauliX": {
+      "correct": 54,
+      "accuracy": 0.9,
+      "balanced_accuracy": 0.6428571428571429,
+      "confusion": [
+        [
+          27,
+          1,
+          0
+        ],
+        [
+          1,
+          27,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ]
+      ]
+    }
+  },
+  "records": [
+    {
+      "blob": "7fe53fc9a3a0f5e86b26389d7c74f986b476e05b",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "4eec1b1260fe9bc7f2f1f171aaa20850b5f8fee7",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "301af219100ebcca6630f48424b9308b7d81d3ad",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "d52a7cf65a35de21ca9475e09b474191b155bed9",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "80ffd4dbc672304a6039c6a48d99db2d27ba7dd6",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "449521038f3740b6bb9a193c20c4fe54b9298856",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "4bafc5caa2f2c02ee7819ecafa3618419259a39a",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "b6e7e50215685c3e931bd3235a9496c99a204329",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "f29ecf2924c2fd8dc355468d714f8c86968005bc",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "5fc383137237935bf0c814f8b1addd68773dac70",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "7f1afaa1bd7dff7182ed398f0218352cd92cc1e1",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "a5c223ffd56bc8cb46f1f000752694d4a2de74d0",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "197577b7cdfe6e4ee09a7dd3df42f860cd646ec5",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "a2abbd933f295790e23a2cc7b4796e8c53f8b72c",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "da6300de0c15f85d40623f2f6a42bc2e78395bb4",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "c2b66f41e2857510f75f288412cfd3688c7c2faf",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "af18a4d918f407c30d639440528ecdd06b1dac8f",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "adba1135a84bf0f767d3cc42016e12c40b0f56fc",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "819fc6863c4a84565fd279b6be9d6f62c8d38a0e",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "96137f236815311241df7cdced902e207923b9bd",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "fca276ce35bcee88178de0fc1544c51b123460fe",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "47f2611f777e03aebf475ffca694014e193a3203",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "c308b948020b847746dc81d907dca63dbbd01c92",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "1bc10fd92f124371a0981cfa7a0c21cae64933e9",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "665823bf7dbbc878e0a291e7dc32d568246e8d66",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "1bbd20b79571d0e9b90a8e6dc946bd36c547e720",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "45e69a4670adc4e9d4bae040b0167a7f1085d560",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "ba1f495b2c2a5cf2236a92815ed1f68c25b89712",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "8a217aec1d41b83807e28f68ff0929ed8c8fdcb2",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "b137735a72600758ccd4dbe36894c623b00725eb",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "84e1dbef7375753a00f92f179b623683cc17bd7a",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "87a72d3b2b87327e3a9c005c6a7a867c4f7141dc",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "b4c046f1ab33356bae26add53801e27b31244549",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "8bee08210ff3d2882ca3ee66abbf2dfe431e632f",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "0acc96fd677cec262a292b73f39beef20bc13770",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "c3af2100da81061c195af70078e38ead35f7bae0",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "fc482a358cdb383ac75e872690cf3f52f5e8b2dc",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "c98545ceca1b6ac398f38177464da4ca77bc63d2",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "f75cb8ef331172220d5dbfefc3fd340fcb3ee585",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "7fe8f66fee89db8a7b03753ac89514c37ccd5069",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "e3ced2315a851c56686a45e7e17079b56af4d426",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "e5f452866b10088c1174d053c9abc132c9c3ff63",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "37533509354d201b95a33c427c597ad36ca099cb",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "bd7e325464e5d453d42072cf01f94981a91e4738",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "785df529eac8d75e1d775d5764a7eeb6134eb25c",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "9c6d0b07ce3196e780b66d83437b060fdf18be37",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "b74d9e0c43c742366145f028cb6a44dfa7a7f7ae",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "55506b25dd8e58b09f7839a9ee275e44f10198d9",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "55331094ed7165e5a5c35c2a4c32b89068238aa5",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "dd5367ab81fcf22678aea9f418e7e09669141288",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "6ed0ff920cc86be19f963b96f2466f4d650630c2",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "18cc21bb56dd1d2e6bdcbfc6fa6f7691ab5acce5",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "b1646798fbf1aedccda3977886fe910bcd1ec8d6",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "00c0619d4a4244130024bf1e328031d66d2ee9c9",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "0ac7881d22cb311fde6e30fa160cb9ad077d9e79",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "56427d7bd6c3969fff3be92008fd8cb185fb3560",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "d1cddcc1d71dfe87e0e28832d7338f3312c42992",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "6d064ab8135644afebf40d37f8ef5a63cf873562",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "9c45da830a4ae45c850178a58db405412b69e06c",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "1a19e235966bc1e96bee85ff417086594733b118",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "f237e50f7fac333dc0f4dba3defe7b86a7c187be",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "efb7ce54db4e5fd7e3aed9587f0476aad24ee6dc",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "e0a05c158f861dcf984bbed5ed7a31de7a58ea2b",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "03130fbafccc31f93faf4c7d655e9a0729d2a051",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "70ad89b720cdd80365da6f5d050d410b41444289",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "a4d60ff173d0404bf5c70488738649098fda6860",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "be09308afe3ecc81b455ab3fe3d423da29b2ee6e",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "89f4a325c207a7833c093ee87ff5120eed279403",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "492cc42d7cceec98d4dd52aecf21b9296435acc3",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "50db8c0ce5bde822aefcd749d059d0b41a57a693",
+      "label": "Early_blight",
+      "split": "train"
+    },
+    {
+      "blob": "e5b6b45a3fe88d5b60b03129e56a319047df24c5",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "8cbe873d92a8c85b4c4ec5448c2364d5d0248615",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "153b3292d94c821a5ad70e6e70f55088f4933125",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "051e7424a6f847612db706ea1655708c06e4c781",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "291c9391e9cb1340bdaca60a8bc70e260107feca",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "b344b3a5987613ce5d407c3314d83d101cbd1760",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "f0a8c1f0a1b84cf990fc07678f5dde022f8e83aa",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "ef0cbb7b8c222b8ee6d41c630be206192652b7c7",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "5290ae149d80be8922e9446026fd4d150ddb1257",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "b6c7e9f794c66f5ba47a7de9306d491ca1263612",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "c9a2f0cd61753375abca7f00d0a99f92b6aeeda3",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "df797a0bbe59c0d9a4aa1e0f4228d7ebb7cb4fd8",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "514ffbc0421736be521c486384349c3cfe1cd7b5",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "a4af9c6f2ed8a2cd227ecded82bee4e506449d59",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "c8b3b6d7e291bf71aa8ebda61533915c712bf89b",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "fd598e7a187ce9465f615b84e3c7f6084483f2ec",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "ce9685a94f65c739d5157006778b395fc2e7329d",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Early_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "4afce20e2403601f96b772558d7962faf617b96a",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "8868ff713c09cf02998ecbd0d47a9bf8df53121d",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "38454030f22f26bf2b2b1767ee20b9f0c55bcd2b",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "63281bb1313873c2ca5b2ac069693ccb03422225",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "f3c2498815490185f62e7637c70900c4142f4ee8",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "b18685724c4bf5d8db7a49b0c7fbbddb20c46128",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "ead9bd70a2df8b62d70fd57630ee6d7bc9656e29",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "9b1e7d9db88774421a7a1f0bcc1c6af60b9a9c08",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "64b205eb77364dc1b32e8c46fb58dbb8e6f28c15",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "e0bdec09d971f05c9bda96254925e306f7de0e2f",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "9578dc14d12bf2f339cc72c556cc644a2b6d71b4",
+      "label": "Early_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "016e6c7f4e5b3e4de86f723f7860a6d3e4c5096b",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "f84765d76ef09fb22790840731b0601c33293fc0",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "1da4dc7d837188cf3adb933e312e4b8b04797e40",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "d0a7d597b7f1c7b7470b512d19c0f5286ac93385",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "01fcf894d337e39a74a7e4a78e5a431f0eff425b",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "d9cec7dd07f995113b030712cbd43a5f51c60301",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "01682c9ae8b77b2b2299fba8e90c9df84ab8030f",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "b409fcb1ed300f9070f06e07049172c153ce97fd",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "49f67a851e00eb6ed49646d71926fa33d1fee0c7",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "6969cd61dccde43870296b833ac2102dad26da5b",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "501e65f54f644d9003a6e3ee1ccbf58e9bdf8207",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "bd705cebc314fb538ffc949e3fdada0850a243b1",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "23dafdaac32bde34725c99da57cec8beef1b2514",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "8c332e65c98c9c23d972c7042ad97c18df127d32",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "107b446270dac6d716780174b0c9e80eea98b873",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "e51cf7aa6a3af0d502bc13e0c9f12ffffe717966",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "9c0402aa4cc4dc0b60ac5de7f8d400c0479bc15a",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "980a9928a5e31a64c80c0c636fcd6f0709e24d7f",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "8c627f6bcb7dff883db0eff6bf002a8a1a1584e6",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "a87a551e9ef64381fb1329018450e8caa05ec4af",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "576caf6368bd02519e3ab22c00bcc1626a1246da",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "7bca75d89a28f34971b41cc4b4f642d60f844326",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "3fb7144ce1bcd77fc660c35ddde748a0d2203a3e",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "d0e51acf459b6de1c7d6a1b6588817c6c4e17c39",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "e951184960d9767736e5a89e516979af9beb4821",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "d82f97c7b065abe98ab54e79eec65606214fbc96",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "2a4afe645c36fda8599b7ddb1f8d59fe2d8598d6",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "56f9ecdcda2e8f5c864c45a53f081939cfcc1907",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "d17339719c14efdf7326d8765a372f5e526672f6",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "fe4ddc59cb5f29a0be621a7f45bd7996fcbb7c50",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "891229af2548c59c1a5cd9c24074e622532546ec",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "06a87f1e2e42aed425861db94c1856af5c2f2e86",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "61e9f9ec466f0be91941b90eee35e315bf932fa4",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "e0af3601bf02845f2dfcbbf59434c811d76d85c8",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "19c6a65f528762ff6421406f16a413433c9e4056",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "fdff45fc25e45eb99247ef68bb915b744baf8bf6",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "f9495c48d40982f54d04f6108dcf3cde5aafaf72",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "510f28477b3b9b752fd10b654f82399da9df2f7e",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "6e632d1d4efe9f5534f87d74c72ae681b2175cf3",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "e590a30eba41cb6ab8ffc7b5316b19a1cb366626",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "8499f46f03ff2ed416143672093626d2def692da",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "b6e2c4b331f2fe1182c7ebb3a477974dc477f8c6",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "3863a3d71e6dbc36ba09e2b6a7c6555492eebe14",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "94e4367ba11ad7e028e08090517dad770196b2de",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "fc41a01585f74a255f24f2569e3de287cb3528d3",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "a7ac8911b99bb91b6ff36373b68c52fa727ecc74",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "7ce3e66c13bae82a3074afcc14b826919cf87e93",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "d92d0c46cff8bad365858b6fcda48b32e0c1d5c1",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "393036f1769774d9bad51d1b6d1f85e1e699b414",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "31fae897532ecd1f48aef0f5089dcf1f4a8309a1",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "8eca1a72a16d500b06571f00e9bcc27d41f02658",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "18ada9cb43c42a9970b05e724b1da2d3cd320a19",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "ccb20671085dd63eb29902a891043bdcd369776d",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "1c3bcbfe3f0c8f4386d7f7500e0727881c2fda41",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "be08248b07d2cf7fda965d4b07e9c2e458c37db6",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "533daba5d80e1742dc563b420531bd78e7f50269",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "a93142891b41362c702d778b8e995cbdd3a36d6b",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "25a5a8f33487e2c192fe7f47d39fbebca0d883bc",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "8d418bc1c34f67afc00e0163ae16d1812660295e",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "398348bcb67ebfba76e618a4c83de3514e006c0b",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "88b828dba05617aca47964d0d43874a461496cab",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "49c1fbb8c3a5ce8fd7ab7d2762225da3cdcc6416",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "7e9eec817a33b7193ac5f36d27d3cdcb862cc12c",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "6a73c33cbe4e6f7a443e075bcfb25c835cef3b90",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "b79c8e042477df51db5e609512075c4d552b6d67",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "d857667f4def127330c108dcebb88d7c3fcceba7",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "abea111edb331d35989fee373b5ba81992bf4ec4",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "3aa5b73ae46bd4905b786bb2cbd5d8cb02b3f358",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "a1937b525443ad1c54fe48976b028bc373b551fe",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "f34ac5fc65f0cdc4b12158a3c4f61024ad72b89e",
+      "label": "Late_blight",
+      "split": "train"
+    },
+    {
+      "blob": "d328559d3fce0b04646d429da9eee6da005cb1df",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "d6a0c85a2d8eaf618c926c625c1a938cbfd14ce5",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "healthy",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "33260769fde1b12c189b28495ded4f2cdf1da6f9",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "72f4860230c7b4e1b1a8c277a1d582dcb5ba4a39",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "ab97e086fe2d109fa09e533c0591c0fc44f2a60d",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "ff05d33f3b426ab560cbd328519409444b9d88b8",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "c21b8136a23ec952aa19756003b37c8e8a37d5c1",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "f4aa541d3c517c73934c900623d0d3ca5bbbd7fd",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "1d5ba01aadeeb3d70f61d92028fa2992c3f63091",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "38094c08bb7656ee6eb91d55ee61928a84465d8f",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "healthy",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "b8b1f864f28ed04811e7b0104083c5dd5b897821",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "bddc9e65ef2ab7562d5fd55df76fa09cbbc94ac5",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "0bba7cd1ebbdd8aacf7a748802158eaa5157950a",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Early_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "a7c16a0563da9041a5ab92657575563fae1f8a83",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Early_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "956b0883b3c45eb1bea1bed3ec41813ad3e6132e",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "6922b58d288e5938f5c1c4b22cc3975d0d193feb",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "e1b6399d3027adf8d5a1257ce6b6d250bcefe6b3",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "f474cc23d7389f85a750049c564663403230b121",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "2854e87ebafb1459650396d9624662fb2de6bb87",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "33ac92470e5e04b29029fba29d1c63dea7d2cc98",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "1975d5bb3f7e52532fbc4d0809bccfd3d32d0daf",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "0cb5d4075c0ff19599ee45d5d6b1fda04fe3e35e",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "1f9bfb8274e6f30431ec01d9f7081edeb420700c",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "770776522de724d8a18f9eae5e176a3f5161e64c",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "b5d3255caccee520af4926bb208ba66bdd825711",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "b8f6d4d48e2c26c5efa842b020ad710df093e859",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Early_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "d52ad1e6421e701f9220caf37a0c3dc7941415e5",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Early_blight",
+      "RF": "Early_blight",
+      "KNN": "Early_blight",
+      "Z": "Early_blight",
+      "ZZ": "Early_blight",
+      "PauliX": "Early_blight"
+    },
+    {
+      "blob": "b17f7cbd7dfce26004ca1ad6a0b3b05e732be0e8",
+      "label": "Late_blight",
+      "split": "test",
+      "RBF": "Late_blight",
+      "RF": "Late_blight",
+      "KNN": "Early_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "667cb61973a3832c2744936b28a73772e89aa984",
+      "label": "healthy",
+      "split": "train"
+    },
+    {
+      "blob": "c67e3bd7e5ed997a0ff5eacbf132331b7a1b99be",
+      "label": "healthy",
+      "split": "train"
+    },
+    {
+      "blob": "024732dc5086a01970650d31a141b193c7762d4d",
+      "label": "healthy",
+      "split": "train"
+    },
+    {
+      "blob": "f97c1b353e7f8d64b1facd5a9c882fcea4d41f6a",
+      "label": "healthy",
+      "split": "train"
+    },
+    {
+      "blob": "582b2cba6ec4c318658139df341a3c78b1c8de57",
+      "label": "healthy",
+      "split": "train"
+    },
+    {
+      "blob": "79d280f152e5b5964830728e7c0212eee351ce19",
+      "label": "healthy",
+      "split": "train"
+    },
+    {
+      "blob": "bcecb9b20c72dc5815553159b9123396a909435b",
+      "label": "healthy",
+      "split": "train"
+    },
+    {
+      "blob": "12e0fd7613eb9823db89a949b1b5aefa5a71fd9d",
+      "label": "healthy",
+      "split": "train"
+    },
+    {
+      "blob": "ee3a98961ed536a69380b66be875136ccb6c3a07",
+      "label": "healthy",
+      "split": "train"
+    },
+    {
+      "blob": "df86e41c4ef31402018455eba4fef11bbb9c97ce",
+      "label": "healthy",
+      "split": "train"
+    },
+    {
+      "blob": "b0d59898f38a746c6efb5d00e8f2c9b121946908",
+      "label": "healthy",
+      "split": "test",
+      "RBF": "healthy",
+      "RF": "healthy",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "3048be814d43f7926c7f5165451b7cfc291a059a",
+      "label": "healthy",
+      "split": "test",
+      "RBF": "healthy",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "cd436eff32d832bde8dd0cd25a76bf52d2355935",
+      "label": "healthy",
+      "split": "test",
+      "RBF": "healthy",
+      "RF": "healthy",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    },
+    {
+      "blob": "ce09e9d8d12ba48ebc473663a4cda4bfcc960527",
+      "label": "healthy",
+      "split": "test",
+      "RBF": "healthy",
+      "RF": "Late_blight",
+      "KNN": "Late_blight",
+      "Z": "Late_blight",
+      "ZZ": "Late_blight",
+      "PauliX": "Late_blight"
+    }
+  ]
+}

@@ -1,94 +1,42 @@
-# QuantaLeaf | Comparing classifiers on potato leaf images
+# QuantaLeaf | Do simulated quantum kernels help classify potato leaf images?
 
-The feature workflow uses frozen ImageNet ResNet50 representations. The interactive app uses a separate ResNet50 classification head. The image demo does not perform quantum inference.
+**Undergraduate thesis · Government College University Faisalabad · 2026**
 
-## Recheck the comparison
-Use the original project environment and original labelled images. Rebuild the manifest and inspect image families before splitting. Keep images of one leaf or plant together when identifiers exist. After running src/balance_data.py and src/extract_features.py in order, run `python compare_clean.py` from the repository root. Run `python compare_clean.py --quantum` for a complete comparison including the three simulated kernels.
+A classical RBF support vector machine correctly classified 57 of 60 images in a new PlantVillage experiment. The best simulated quantum kernel on that split, Pauli X, classified 54. All three quantum kernels missed every healthy image in this small, imbalanced test set. Overall accuracy obscured that failure.
 
-The script checks row labels, removes exact duplicate files within partitions and rejects byte-identical images across partitions. It samples 150 unique training and 60 validation images separately, then fits scaling and nine PCA components on the 150 training images only. The results/clean_comparison directory records hashes and per-image predictions. Archive each run before repeating. Random seeds alone may not control all backend sampling. Record the simulator configuration.
+## December 2026 reanalysis
 
-The original validation data have been inspected previously. This is an exploratory comparison. Exact hashes do not detect recompressed images or multiple views of one leaf. Use an untouched group-held-out dataset before making performance claims. Run test_split.py for a synthetic classical smoke test. The full images, weights and Qiskit runtime were not tested here.
+| Classifier | Original class mix, correct / 60 | Balanced accuracy on that split | Equal class counts, correct / 60 |
+|---|---:|---:|---:|
+| RBF SVM | 57 | 96.4% | 56 |
+| Random forest | 54 | 78.6% | 56 |
+| 7 nearest neighbours | 52 | 61.9% | 54 |
+| Z kernel | 53 | 63.1% | 50 |
+| ZZ kernel | 48 | 57.1% | 49 |
+| Pauli X kernel | 54 | 64.3% | 50 |
 
-Train with src/train_resnet.py or use a verified matching checkpoint. Test with the checkpoint absent, corrupted and valid. In the first two cases no scores should appear. Verify the three label indices and compare app predictions with an offline run on known examples.
+The first split used 70 early blight, 70 late blight and 10 healthy training images, with 28, 28 and 4 held out. After inspecting performance, I examined a balanced sample of 50 training and 20 test images per class. It reuses some images, so it is a sensitivity check. Neither experiment establishes a quantum advantage. Both used simulation on a CPU.
 
-## Quick Start
+## Methods and audit trail
 
-### Prerequisites
-- Python 3.11.x
-- Windows 10/11, macOS, or Linux
+- Public [PlantVillage colour images](https://github.com/spMohanty/PlantVillage-Dataset/tree/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color) were sampled deterministically. The script verifies Git blob hashes and refuses duplicate decoded pixels within each experiment. The original thesis image archive was unavailable. Exact duplicate checks cannot rule out multiple views of the same plant.
+- Frozen ImageNet ResNet50 V2 weights produce 2,048 features. Standardisation, nine-component PCA and min–max scaling are fitted only on the 150 training images. All six models use the same representations and partitions in each experiment.
+- The classical SVM uses C=10. Kernel SVMs use C=1 and squared statevector overlaps for two repetitions of nine-qubit circuits. These are fixed choices. Kernel-specific tuning, external field images and plant-level splitting remain future checks.
+- [Initial run](leaf_results.json) and [balanced sensitivity](balanced_results.json) contain source hashes, labels, test predictions and confusion matrices. Rows are true classes and columns are predictions in early blight, late blight, healthy order.
 
-### Installation
+## Reproduce
 
-```bash
-# 1. Clone the repository
-git clone https://github.com/Nadeem786087/QuantaLeaf.git
-cd QuantaLeaf
+Use a new Python 3.12 environment. CPU wheels for PyTorch can be obtained from the official PyTorch CPU index.
 
-# 2. Create and activate virtual environment
-python -m venv venv
-
-# Windows
-venv\Scripts\activate
-
-# macOS / Linux
-source venv/bin/activate
-
-# 3. Install dependencies
-pip install -r requirements.txt
+```sh
+python -m pip install -r requirements-leaf.txt
+python reproduce_leaf.py
 ```
 
-### Run the App
+The script downloads image files and pretrained weights. Keep images/ local. Original plots, stored CSVs and the Streamlit visualisations describe earlier experiments using a pooled split with potential overlap. Use the JSON outputs above for the new comparison.
 
-```bash
-streamlit run app/app.py
-```
+## Image demo
 
-Open `http://localhost:8501` in your browser.
+The app uses a separate trained classification head. In the original thesis environment install requirements.txt, supply a matching trained models/resnet50_potato.pth and run `streamlit run app/app.py`. Without verified weights the demo cannot be used for prediction. The app checkpoint is independent of the feature extractor used above.
 
-## Dataset
-
-**Potato Disease Detection Dataset** — Mitesh, Kaggle (2024) · MIT License
-
-| Class | Images |
-|-------|--------|
-| Early Blight (*Alternaria solani*) | 1,000 |
-| Late Blight (*Phytophthora infestans*) | 1,000 |
-| Healthy | 152 |
-| **Total** | **2,152** |
-
-Split: 80/20 stratified · Oversampled to 800 per class (train) · n=431 validation
-
-Place the three Potato___ class folders under `archive (4)/` as defined in src/dataset.py. Create data/ before running src/dataset.py. Use a clean project folder when regenerating features. Historical figures and scores may reflect overlap between oversampled rows. Recompute before citing accuracy.
-
-## Citation
-
-If you use this work, please cite:
-
-```bibtex
-@thesis{nadeem2026quantaleaf,
-  title     = {QuantaLeaf: A Quantum-Classical Hybrid Framework for
-               Interpretable Potato Leaf Disease Diagnosis},
-  author    = {Nadeem, Muhammad},
-  year      = {2026},
-  school    = {GC University Faisalabad},
-  type      = {BS Bioinformatics Final Year Project},
-  supervisor = {Dr. Muhammad Shahid}
-}
-```
-
----
-
-## License
-
-This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for details.
-
-Dataset: Potato Disease Detection Dataset (Mitesh, Kaggle, 2024) — MIT License.
-
----
-
-<p align="center">
-  <sub>
-    QuantaLeaf v3.0 · BS Bioinformatics Final Year Project · GC University Faisalabad · June 2026<br>
-    Research platform — not a clinical diagnostic tool
-  </sub>
-</p>
+Muhammad Nadeem • BS Bioinformatics thesis under Dr Muhammad Shahid. Code and documentation revised with AI assistance. [Code licence](LICENSE). Source images retain their own terms.
