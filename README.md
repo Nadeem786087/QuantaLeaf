@@ -1,6 +1,6 @@
 # QuantaLeaf · potato leaf classification
 
-![Python](https://img.shields.io/badge/Python-3.12-176585) ![Framework](https://img.shields.io/badge/Qiskit-1.4.5-176585) ![License](https://img.shields.io/badge/license-MIT-526575) [![Checks](https://github.com/Nadeem786087/QuantaLeaf/actions/workflows/checks.yml/badge.svg)](https://github.com/Nadeem786087/QuantaLeaf/actions/workflows/checks.yml) [![Explorer](https://img.shields.io/badge/Streamlit-run_locally-087A73)](#run-locally)
+![Python](https://img.shields.io/badge/Python-3.12-176585) ![Framework](https://img.shields.io/badge/Qiskit-1.4.5-176585) ![License](https://img.shields.io/badge/license-MIT-526575) [![Checks](https://github.com/Nadeem786087/QuantaLeaf/actions/workflows/checks.yml/badge.svg)](https://github.com/Nadeem786087/QuantaLeaf/actions/workflows/checks.yml) [![Explorer](https://img.shields.io/badge/Streamlit-live_demo-087A73)](https://quantaleaf-nadeem.streamlit.app/)
 
 **Does a simulated quantum kernel improve classification when every model sees the same leaves?** In this small reanalysis, the RBF support vector machine classified 45 of 49 held-out leaves correctly. Pauli X classified 44. The difference is one leaf. No quantum advantage is claimed.
 
